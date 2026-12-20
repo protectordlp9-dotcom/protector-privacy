@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Protector AI Data Loss Prevention</title>
+  <style>
+    body{font:16px/1.6 system-ui,-apple-system,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#10202d;background:#fafbfc}
+    .card{background:#fff;border:1px solid #dde3e8;border-radius:12px;padding:28px 32px}
+    h1{font-size:26px;margin-top:0;color:#1f7a5a}
+    h2{font-size:18px;margin-top:24px}
+    li{margin-bottom:8px}
+    footer{margin-top:24px;font-size:13px;color:#5a6b79}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Privacy Policy — Protector</h1>
+    <p><strong>Effective Date:</strong> December 20, 2026</p>
+    <p>Protector ("the Extension") is built with a strict local-first privacy architecture. All text scanning, masking, and blocking occur <strong>100% locally inside your browser</strong>.</p>
+    <h2>1. Data We Do Not Collect</h2>
+    <ul>
+      <li><strong>Zero Prompt or Search Transmission:</strong> Protector never transmits your prompts, search queries, custom rules, or activity logs to any external server.</li>
+      <li><strong>No Message Storage:</strong> The text you type or paste into AI chat tools or search engines is never stored in browser storage or remotely.</li>
+      <li><strong>No Analytics or Tracking:</strong> Protector uses zero third-party analytics, telemetry, or advertising trackers.</li>
+    </ul>
+    <h2>2. Data Stored Locally in Your Browser</h2>
+    <ul>
+      <li><strong>Preferences (<code>chrome.storage.sync</code>):</strong> Your detection rule settings (Allow, Mask, Warn, Block), enabled sites list, custom Pro rules, and license activation status are stored locally in your browser profile.</li>
+      <li><strong>Audit Log Metadata (<code>chrome.storage.local</code>):</strong> Protector stores up to 500 local activity entries containing only the timestamp, website hostname, action taken (Blocked, Masked, or Warned), and detected category label (e.g., "PAN" or "API key"). You can export or clear this log anytime from the Extension Options page.</li>
+    </ul>
+    <h2>3. Permissions Justification</h2>
+    <ul>
+      <li><strong><code>storage</code>:</strong> Used solely to save your preferences and local audit log metadata on your device.</li>
+      <li><strong>Host Permissions:</strong> Used strictly to run the local content script on supported AI chat assistants and search engines so sensitive data can be masked or blocked before submission.</li>
+    </ul>
+    <h2>4. Contact</h2>
+    <p>For privacy questions or support, please open an issue on this GitHub repository.</p>
+    <footer>Protector — Local-First AI Data Loss Prevention</footer>
+  </div>
+</body>
+</html>
